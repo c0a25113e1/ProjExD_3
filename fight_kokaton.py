@@ -189,7 +189,7 @@ def main():
                 time.sleep(5)
                 return
 
-        for j, beam in enumerate(beams):    # ビームと爆弾の衝突判定
+        for j, beam in enumerate(beams):    # ビームと爆弾の衝突判定 演習2でjを追加
             if beam is not None:
                 for i, bomb in enumerate(bombs):
                     if bomb is not None:
