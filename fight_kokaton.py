@@ -154,6 +154,10 @@ class Score:
         self.rct.center = (100, HEIGHT - 50) #画面の左下に描画
 
     def update(self, screen: pg.Surface):  #アップデートメソッド
+        """
+        現在のスコアを文字列として描画し、画面に表示する。
+        引数:screen (pg.Surface): スコアを描画するゲーム画面。
+        """
         self.img = self.fonto.render(f"Score: {self.value}", 0, self.color) #現在のスコアを表示させる文字列Surfaceの生成
         screen.blit(self.img, self.rct)  #スクリーンにblit
 
